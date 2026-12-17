@@ -30,7 +30,7 @@ A complete, secure, beginner-friendly Car Rental Management System implementing 
 
 1. Start **Apache** and **MySQL** in the XAMPP Control Panel.
 2. Open phpMyAdmin (`http://localhost/phpmyadmin`) and import `database.sql`.
-3. Visit `http://localhost/malek/` in your browser.
+3. Visit `http://localhost/name_of_folder/` in your browser.
 
 ## Demo Accounts (Password for all: `123456`)
 
