@@ -1,0 +1,5 @@
+# Ignored personal report & temporary Office/OS files
+my report.docx
+~$*.docx
+.DS_Store
+Thumbs.db
