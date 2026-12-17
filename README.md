@@ -2,6 +2,16 @@
 
 A complete, secure, beginner-friendly Car Rental Management System implementing all customer, branch employee, administrator, and reporting features on a normalized 6-table 3NF MySQL database.
 
+## Team Members
+
+| Name | Student ID |
+| --- | --- |
+| مالك احمد فريجد احمد | `2505847` |
+| سيف الدين السيد العربي | `2505042` |
+| اسامه احمد فتحي | `2505019` |
+| مازن عصام الدين مصطفى ابراهيم | `2505075` |
+| عبدالرحمن محمد أحمد أحمد مختار | `2505050` |
+
 ## Database Schema (`database.sql`)
 
 6 normalized InnoDB tables (all FKs use `ON DELETE RESTRICT` + `CHECK` constraints):
