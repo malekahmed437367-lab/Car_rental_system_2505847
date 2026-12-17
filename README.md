@@ -6,7 +6,7 @@ A complete, secure, beginner-friendly Car Rental Management System implementing 
 
 | Name | Student ID |
 | --- | --- |
-| مالك احمد فريجد احمد | `2505847` |
+| مالك احمد فريد احمد | `2505847` |
 | سيف الدين السيد العربي | `2505042` |
 | اسامه احمد فتحي | `2505019` |
 | مازن عصام الدين مصطفى ابراهيم | `2505075` |
